@@ -6,3 +6,5 @@ Popular pages:
 * [Building from Source](https://github.com/cs130-w21/16/wiki/Building-from-Source)
 * [Roadmap]()
 * [Usage and Demo]()
+
+![IMG_6326](https://user-images.githubusercontent.com/10168472/109927021-7b362d80-7c78-11eb-8f44-5add5e92c880.jpeg)
