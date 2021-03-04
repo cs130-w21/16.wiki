@@ -20,7 +20,7 @@ Note: Currently, Potluck only supports iOS devices, and will require either Xcod
 
 `npm start`
 
-The javascript bundle should be built and ready for deployment, see [Deployment]().
+The javascript bundle should be built and ready for deployment, see [Deployment](https://github.com/cs130-w21/16/wiki/Deployment).
 
 
 
