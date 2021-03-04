@@ -10,4 +10,6 @@ Scan the QR code with your phone and it should open Expo Go and launch Potluck.
 
 In Expo on the menubar click 'Run on iOS Simulator'
 
+***
+
 Now that you've got the app built, see [Usage]() to learn how to use Potluck!
