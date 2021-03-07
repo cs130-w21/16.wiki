@@ -6,7 +6,7 @@ See below for deployment instructions to an iOS device, or an iOS simulator on M
 
 ## Deployment For iOS
 
-Scan the QR code with your phone and it should open Expo Go and launch Potluck. 
+Scan the QR code with your phone and it should open Expo Go and begin launching Potluck.
 
 ## Deployment For Mac
 
