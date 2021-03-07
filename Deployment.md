@@ -12,4 +12,4 @@ In Expo on the menubar click 'Run on iOS Simulator'
 
 ***
 
-Now that you've got the app built, see [Usage]() to learn how to use Potluck!
+Now that you've got the app built, see [Usage](https://github.com/cs130-w21/16/wiki/Usage) to learn how to use Potluck!
