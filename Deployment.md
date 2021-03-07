@@ -1,6 +1,8 @@
-When the product is built with expo, this webpage should be automatically opened in your browser:
+When the metro bundle is built, an expo webpage should be automatically opened in your browser:
 
 <img width="1183" alt="Screen Shot 2021-03-03 at 10 39 47 PM" src="https://user-images.githubusercontent.com/10168472/109922118-bf71ff80-7c71-11eb-97f6-5736e562127d.png">
+
+See below for deployment instructions to an iOS device, or an iOS simulator on Mac. 
 
 ## Deployment For iOS
 
