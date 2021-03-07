@@ -16,4 +16,4 @@ This should start Xcode and begin running a simulator. Once the simulated iPhone
 
 ***
 
-Now that you've got the app built, see [Usage and Demo](https://github.com/cs130-w21/16/wiki/Usage) to learn how to use Potluck!
+Now that you've got the app built, see [Usage and Demo](https://github.com/cs130-w21/16/wiki/Usage-and-Demo) to learn how to use Potluck!
