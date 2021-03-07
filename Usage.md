@@ -4,13 +4,13 @@ A video demo can be found [here](https://www.youtube.com/embed/_GmfYc5HhTI?start
 
 ## Pages
 
-### Featured Menu
+(### Featured-Menu)
 
 Upon opening you should see this screen:
 
 <img src="https://user-images.githubusercontent.com/10168472/110231764-8da9a480-7ece-11eb-984b-117074a4c3ce.PNG" width="250">
 
-From top to bottom you can see the Navbar, A filter bar, A side scrolling list of recommended chefs, and a vertically scrolling menu of all the dishes on our app (see Dish Page).
+From top to bottom you can see the [NavBar](## Navigation-Bar), A filter bar, A side scrolling list of recommended chefs, and a vertically scrolling menu of all the dishes on our app (see Dish Page).
 
 Tapping on one of the Dishes will open that dish's page. Tapping on a chef either in the list of chefs, or on their name on a dish card, will bring up the chef's page (see Chef Page).
 
@@ -38,7 +38,7 @@ The chef page shows the Chef's Name, Bio, description, Dishes and Reviews. Also 
 <img src="https://user-images.githubusercontent.com/10168472/110233232-8044e800-7ed7-11eb-8784-216398dab083.PNG" width="250">
 <img src="https://user-images.githubusercontent.com/10168472/110233234-820eab80-7ed7-11eb-8aa3-bce8584f20ae.PNG" width="250">
 
-## Navigation Bar
+(## Navigation-Bar)
 
 From the Navbar you can access Search and checkout functionality
 
