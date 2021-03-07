@@ -10,7 +10,7 @@ Upon opening you should see this screen:
 
 <img src="https://user-images.githubusercontent.com/10168472/110231764-8da9a480-7ece-11eb-984b-117074a4c3ce.PNG" width="250">
 
-From top to bottom you can see the [NavBar](https://github.com/cs130-w21/16/wiki/Usage/#navigation-bar), A filter bar, A side scrolling list of recommended chefs, and a vertically scrolling menu of all the dishes on our app (see Dish Page).
+From top to bottom you can see the [NavBar](https://github.com/cs130-w21/16/wiki/Usage#navigation-bar), A filter bar, A side scrolling list of recommended chefs, and a vertically scrolling menu of all the dishes on our app (see Dish Page).
 
 Tapping on one of the Dishes will open that dish's page. Tapping on a chef either in the list of chefs, or on their name on a dish card, will bring up the chef's page (see Chef Page).
 
