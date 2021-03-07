@@ -10,7 +10,9 @@ Scan the QR code with your phone and it should open Expo Go and launch Potluck.
 
 ## Deployment For Mac
 
-In Expo on the menubar click 'Run on iOS Simulator'
+In Expo on the nav menu click 'Run on iOS Simulator'
+
+This should start Xcode and begin running a simulator. Once the simulated iPhone boots, it should automatically open Expo Go and download the Potluck Metro bundle. 
 
 ***
 
