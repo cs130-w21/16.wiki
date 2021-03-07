@@ -38,7 +38,7 @@ The chef page shows the Chef's Name, Bio, description, Dishes and Reviews. Also 
 <img src="https://user-images.githubusercontent.com/10168472/110233232-8044e800-7ed7-11eb-8784-216398dab083.PNG" width="250">
 <img src="https://user-images.githubusercontent.com/10168472/110233234-820eab80-7ed7-11eb-8aa3-bce8584f20ae.PNG" width="250">
 
-(## Navigation-Bar)
+## Navigation-Bar
 
 From the Navbar you can access Search and checkout functionality
 
