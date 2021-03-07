@@ -1,6 +1,6 @@
 With the app built and running on your device of choosing, you can now start adding items to your cart and submit an order!
 
-A video demo can be found [here](https://www.youtube.com/watch?v=_GmfYc5HhTI?start=152?end=322)
+A video demo can be found [here](https://www.youtube.com/embed/_GmfYc5HhTI?start=152?end=322)
 
 ## Pages
 
