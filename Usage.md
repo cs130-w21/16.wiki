@@ -68,7 +68,7 @@ After review, you can hit pay with cash or pay with venmo to indicate your prefe
 
 ### Order Tracking
 
-Once your item's have been ordered, you can track their progress from the order tracking screen. Here you'll be updated at every stage of the dish's preparation, and once fulfilled, you will be prompted to close the order on your end, and review the Dish. 
+Once your items have been ordered, you can track each one's progress from the order tracking screen. Here you'll be updated at every stage of preparation for each chef you've ordered from. Once fulfilled, you will be prompted to close the order on your end, and review the Dish. 
 
 <img src="https://user-images.githubusercontent.com/10168472/110235658-3a435080-7ee6-11eb-911d-5ec8cd95afed.PNG" width="250">
 <img src="https://user-images.githubusercontent.com/10168472/110235661-3d3e4100-7ee6-11eb-9962-2df4a19bc900.PNG" width="250">
