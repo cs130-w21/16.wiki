@@ -41,7 +41,7 @@ From the Navbar you can access Search and checkout functionality
 
 ### Search
 
-In the Navbar, tapping the search icon in the top left will bring up a text box. Typing here will find the dish which is closest to matching the search string. Tapping on the location icon in the top right will bring up potluck's [Map Page]().
+In the Navbar, tapping the search icon in the top left will bring up a text box. Typing here will find the dish which is closest to matching the search string. Tapping on the location icon in the top right will bring up potluck's [Map Page](https://github.com/cs130-w21/16/wiki/Usage-and-Demo#map-page).
 
 <img src="https://user-images.githubusercontent.com/10168472/110231917-656e7580-7ecf-11eb-8b1d-da71aa953404.jpeg" width="250">
 
