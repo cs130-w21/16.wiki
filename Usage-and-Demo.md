@@ -41,9 +41,16 @@ From the Navbar you can access Search and checkout functionality
 
 ### Search
 
-In the Navbar, tapping the search icon in the top left will bring up a text box. Typing here will find the dish which is closest to matching the search string. 
+In the Navbar, tapping the search icon in the top left will bring up a text box. Typing here will find the dish which is closest to matching the search string. Tapping on the location icon in the top right will bring up potluck's [Map Page]().
 
 <img src="https://user-images.githubusercontent.com/10168472/110231917-656e7580-7ecf-11eb-8b1d-da71aa953404.jpeg" width="250">
+
+### Map Page
+
+In the map page, you'll see a map accompanied with pins where any nearby chef is. Tapping on the pin will bring up information on that chef in a card. Tapping this card will bring up the chef's Chef Page. 
+
+<img src="https://user-images.githubusercontent.com/10168472/110258916-c5116300-7f59-11eb-9ce6-b4e51b321759.PNG" width="250">
+<img src="https://user-images.githubusercontent.com/10168472/110258918-c6429000-7f59-11eb-9e72-30bd6fb90a06.PNG" width="250">
 
 ### Cart
 
